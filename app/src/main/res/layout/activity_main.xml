@@ -55,26 +55,30 @@
         android:layout_margin="20dp" />
 
     <Button
-        android:id="@+id/reboot"
-        android:layout_width="200dp"
+        android:id="@+id/btnStart"
+        android:layout_width="wrap_content"
         android:layout_height="60dp"
         android:layout_alignParentBottom="true"
-        android:layout_margin="20dp"
-        android:layout_marginStart="51dp"
-        android:layout_marginEnd="291dp"
-        android:layout_marginBottom="331dp"
-        android:layout_toStartOf="@+id/btnCar2"
+        android:layout_marginStart="20dp"
+        android:layout_marginBottom="21dp"
         android:layout_toEndOf="@+id/btnCar1"
-        android:text="Заново" />
+        android:paddingLeft="20dp"
+        android:paddingRight="20dp"
+        android:text="СТАРТ" />
 
     <Button
-        android:id="@+id/btnCar2"
-        android:layout_width="200dp"
+        android:id="@+id/reboot"
+        android:layout_width="wrap_content"
         android:layout_height="60dp"
-        android:text="Зеленая машина"
-        android:layout_alignParentBottom="true"
-        android:layout_alignParentRight="true"
-        android:layout_margin="20dp" />
+        android:layout_above="@id/btnCar1"
+        android:layout_marginStart="19dp"
+        android:layout_marginEnd="1dp"
+        android:layout_marginBottom="-81dp"
+        android:layout_toStartOf="@+id/btnCar2"
+        android:layout_toEndOf="@id/btnStart"
+        android:paddingLeft="20dp"
+        android:paddingRight="20dp"
+        android:text="ЗАНОВО" />
 
     <TextView
         android:id="@+id/tvWinner"
